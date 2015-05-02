@@ -1,6 +1,7 @@
 This is very flexible and will change, but here's the idea
 
 **v2.0 - First public release with installer**
+
 -Newly re-designed interface for clearer moves
 -OS-dependent display for consistency
 -existing PoMoCo 1.0 functions
@@ -16,6 +17,7 @@ This is very flexible and will change, but here's the idea
 -servo offset calibration wizard
 
 **v2.1**
+
 Requiring servotor32 V2.1 firmware:
 -ultrasonic module widget (like servo widget)
 -write offests to servotor32
@@ -27,6 +29,7 @@ Requiring servotor32 V2.1 firmware:
 	https://github.com/daid/Cura/tree/SteamEngine/Cura/avr_isp
 
 **v2.2**
+
 -keyboard bindings for moves
 -Built-in live-scripting window
 -moved robot definitions to folder-based system
@@ -34,6 +37,7 @@ Requiring servotor32 V2.1 firmware:
 -interchange is robust to modules being missing
 
 **v2.3**
+
 -switch from DC to GraphicsContext (smoother graphics)
 -convert from wx.CallAfter to pub/sub:
 	http://www.blog.pythonlibrary.org/2010/06/27/wxpython-and-pubsub-a-simple-tutorial/
@@ -41,9 +45,11 @@ Requiring servotor32 V2.1 firmware:
 	here's a good basis: https://github.com/daid/Cura/blob/master/Cura/gui/preview3d.py
 
 **v2.4**
+
 -dynamic orientation based on linalg
 -gamepad interface
 
 **v2.???** 
+
 -ROS integration (investigating feasibility)
 -conversion of basic python logic to move files to arduino code (investigating feasibility)
