@@ -6,11 +6,11 @@ This is very flexible and will change, but here's the idea
 * OS-dependent display for consistency
 * existing PoMoCo 1.0 functions
 * Robust Serial connection
-* * intelligently queries the OS for serial ports
-* * capable of auto-sorting serial ports based on likelihood of servotor32
-* -- auto-detect when connection dropped
-* -- auto-connect button
-* -- offer multiple connection options
+    * intelligently queries the OS for serial ports
+    * capable of auto-sorting serial ports based on likelihood of servotor32
+    * auto-detect when connection dropped
+    * auto-connect button
+    * offer multiple connection options
 * report servotor32 firmware version
 * arduino move code generator
 * console window built-in - redirects stdout
