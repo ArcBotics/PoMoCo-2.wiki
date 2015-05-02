@@ -15,7 +15,7 @@ Installation instructions:
 
 -python 2.7 already installed-
 
-in terminal, run: pip install pyserial
+Install pySerial: in terminal, run: `pip install pyserial`
 
 Install [wxPython Carbon](http://downloads.sourceforge.net/project/wxpython/wxPython/3.0.2.0/wxPython3.0-osx-3.0.2.0-carbon-py2.7.dmg)
 
