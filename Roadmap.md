@@ -1,4 +1,4 @@
-Goals:
+**Goals:**
 v2.0
 -Newly re-designed interface for clearer moves
 -OS-dependent display for consistency
