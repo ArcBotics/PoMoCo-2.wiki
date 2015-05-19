@@ -17,6 +17,8 @@ Installation instructions:
 
 Install pySerial: in terminal, run: `pip install pyserial`
 
+[wxPython] (http://www.wxpython.org/download.php)
+
 Install [wxPython Carbon](http://downloads.sourceforge.net/project/wxpython/wxPython/3.0.2.0/wxPython3.0-osx-3.0.2.0-carbon-py2.7.dmg)
 
 make sure not to install wxPython Cocoa! Its outdated, and will result in weird glitches when dragging icons
